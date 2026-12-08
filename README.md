@@ -32,7 +32,7 @@ flowchart LR
 | # | Exercise | Status |
 |---|----------|--------|
 | 01 | [SSH brute force](exercises/01-ssh-brute-force/README.md) | done |
-| 02 | [TODO](exercises/02-new-exercise/README.md) | in progress |
+| 02 | [Hardening SSH against brute force](exercises/02-password-guessing/README.md) | done |
 
 ## Lab documentation
 
