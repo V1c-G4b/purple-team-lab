@@ -33,6 +33,7 @@ flowchart LR
 |---|----------|--------|
 | 01 | [SSH brute force](exercises/01-ssh-brute-force/README.md) | done |
 | 02 | [Hardening SSH against brute force](exercises/02-password-guessing/README.md) | done |
+| 03 | [Log Detective: Case 01, SSH Brute Force and Key Persistence (T1110.001, T1098.004)](exercises/03-log-detective-case-01/README.md) | done |
 
 ## Lab documentation
 
